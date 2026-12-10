@@ -15,7 +15,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://patlau.com'
-VERSION = 'v034'          # bump with every publish (keep in step with index.html)
+VERSION = 'v035'          # bump with every publish (keep in step with index.html)
 TODAY = '2026-11-25'
 PERSON = SITE + '/#pat-lau'
 OG = SITE + '/media/og-pat-lau-matte-painter-concept-artist-toronto.jpg'

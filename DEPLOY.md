@@ -3,7 +3,7 @@
 Static site on GitHub Pages (branch `main`, root `/`, `.nojekyll`), custom domain in `CNAME`, proxied by Cloudflare.
 
 ## Every publish
-1. Bump the red version tag (bottom-left) in `index.html` (`.site-version` + `<!-- build … -->`) and `VERSION` in `tools/build_pages.py`. Current: **v034** (next: v035).
+1. Bump the red version tag (bottom-left) in `index.html` (`.site-version` + `<!-- build … -->`) and `VERSION` in `tools/build_pages.py`. Current: **v035** (next: v036).
 2. Cache-bust: `/assets/site.js?v=NNN` in `index.html` (preload + script tag); sub-pages get it from the build script.
 3. Run `python3 tools/build_pages.py` — regenerates `assets/site.css`, the specialty pages, `/work/…` pages and the sub-page block of `sitemap.xml`.
 4. Commit to `main` and push. Pages rebuilds in ~1 minute.
