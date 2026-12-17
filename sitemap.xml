@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://patlau.com/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/tl.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/dc.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/dc-b.jpg</image:loc></image:image>
@@ -233,7 +233,7 @@
   <!-- generated sub-pages: begin -->
   <url>
     <loc>https://patlau.com/matte-painter-toronto/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/tl.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/dc.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/druid_matte_11.jpg</image:loc></image:image>
@@ -247,7 +247,7 @@
   </url>
   <url>
     <loc>https://patlau.com/concept-artist-toronto/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/concept/shut-in.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/ae01.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/collosal03.jpg</image:loc></image:image>
@@ -261,7 +261,7 @@
   </url>
   <url>
     <loc>https://patlau.com/vfx-supervisor-toronto/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/vfx/devilsden.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/aobm/erupt.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/vfx/meteor1.jpg</image:loc></image:image>
@@ -271,7 +271,7 @@
   </url>
   <url>
     <loc>https://patlau.com/storyboard-artist-toronto/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/storyboard/sony1.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/storyboard/sony2.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/storyboard/nokia.jpg</image:loc></image:image>
@@ -281,18 +281,18 @@
   </url>
   <url>
     <loc>https://patlau.com/work/the-creator/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/tl.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://patlau.com/work/the-walking-dead-dead-city/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/dc.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/dc-b.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://patlau.com/work/garm-wars-the-last-druid/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/druid_matte_11.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/druid_matte_09.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/druid_matte_04.jpg</image:loc></image:image>
@@ -312,14 +312,14 @@
   </url>
   <url>
     <loc>https://patlau.com/work/resident-evil-retribution/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/re1.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/re3.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/re2.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://patlau.com/work/orphan-black/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/orphan_black_1.1.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/orphan_black_2.1.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/orphan_black_1.0.jpg</image:loc></image:image>
@@ -327,14 +327,14 @@
   </url>
   <url>
     <loc>https://patlau.com/work/star-wars-uprising/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/sw_hoth.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/sw_cloud_city.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/sw_imperial_city.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://patlau.com/work/skrillex-the-devils-den/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/vfx/skrillex1a.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/vfx/skrillex2a.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/vfx/skrillex3a.jpg</image:loc></image:image>
@@ -351,7 +351,7 @@
   </url>
   <url>
     <loc>https://patlau.com/work/erupt-art-of-beat-making/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/aobm/005.5.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/aobm/005.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/aobm/073.jpg</image:loc></image:image>
@@ -372,7 +372,7 @@
   </url>
   <url>
     <loc>https://patlau.com/work/aeon-flux/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/concept/ae01.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/ae02.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/ae03.jpg</image:loc></image:image>
@@ -381,14 +381,14 @@
   </url>
   <url>
     <loc>https://patlau.com/work/colossal/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/concept/collosal03.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/collosal02.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/collosal01.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://patlau.com/work/the-monkey-king/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/concept/underwater.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/heaven.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/concept/buddha2.jpg</image:loc></image:image>
@@ -397,7 +397,7 @@
   </url>
   <url>
     <loc>https://patlau.com/work/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://patlau.com/matte/tl-1600w.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/dc-1600w.jpg</image:loc></image:image>
     <image:image><image:loc>https://patlau.com/matte/druid_matte_11.jpg</image:loc></image:image>

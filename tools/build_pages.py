@@ -15,8 +15,8 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://patlau.com'
-VERSION = 'v034'          # bump with every publish (keep in step with index.html)
-TODAY = '2026-11-25'
+VERSION = 'v035'          # bump with every publish (keep in step with index.html)
+TODAY = '2026-12-16'
 PERSON = SITE + '/#pat-lau'
 OG = SITE + '/media/og-pat-lau-matte-painter-concept-artist-toronto.jpg'
 
@@ -135,7 +135,6 @@ BANNER = '''<header class="banner">
       <a class="btn" href="/#resume">Résumé</a>
       <a class="btn" href="https://www.linkedin.com/in/pat-lau-6b44574/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a class="btn mail" href="#contact" data-contact="email">E-mail</a>
-      <a class="btn tel-btn" href="#contact" data-contact="tel"><span class="lbl-full">Telephone</span><span class="lbl-short">Tel</span><span class="lbl-land">Telephone</span></a>
     </nav>
     <button type="button" class="player" id="player" aria-label="Play background music" aria-pressed="false">
       <canvas id="wave" width="64" height="64"></canvas>
@@ -155,7 +154,7 @@ SPECIALTY_LINKS = [
 def footer():
     links = ' · '.join(f'<a href="{u}">{esc(t)}</a>' for u, t in SPECIALTY_LINKS)
     return f'''<footer id="contact">
-  <p class="foot-contact"><a href="#contact" data-contact="email">E-mail</a> · <a href="#contact" data-contact="tel">Telephone</a> · <a href="https://www.linkedin.com/in/pat-lau-6b44574/" target="_blank" rel="noopener noreferrer me">LinkedIn</a> · <a href="https://vimeo.com/patlau" target="_blank" rel="noopener noreferrer me">Vimeo</a> · <a href="/pat-lau-resume.pdf" download>Résumé PDF</a></p>
+  <p class="foot-contact"><a href="#contact" data-contact="email">E-mail</a> · <a href="https://www.linkedin.com/in/pat-lau-6b44574/" target="_blank" rel="noopener noreferrer me">LinkedIn</a> · <a href="https://vimeo.com/patlau" target="_blank" rel="noopener noreferrer me">Vimeo</a> · <a href="/pat-lau-resume.pdf" download>Résumé PDF</a></p>
   <p class="foot-links">{links}</p>
   <noscript><p>E-mail: patlau.com (at) gmail (dot) com</p></noscript>
   <p>Pat Lau · Matte Painter · Concept Artist · VFX Supervisor · Toronto, Ontario, Canada</p>
@@ -256,7 +255,7 @@ AREA = [{'@type': 'City', 'name': 'Toronto', 'containedInPlace': {'@type': 'Admi
 CTA = '''    <div class="cta">
       <h2>{h}</h2>
       <p>{p}</p>
-      <p class="resume-actions"><a class="btn" href="#contact" data-contact="email">E-mail Pat</a> <a class="btn" href="#contact" data-contact="tel">Telephone</a> <a class="btn" href="/pat-lau-resume.pdf" download>Résumé (PDF)</a></p>
+      <p class="resume-actions"><a class="btn" href="#contact" data-contact="email">E-mail Pat</a> <a class="btn" href="/pat-lau-resume.pdf" download>Résumé (PDF)</a></p>
     </div>'''
 
 # ---------------------------------------------------------------- projects
@@ -412,7 +411,7 @@ SPECIALTIES = [
       <h2>See the before and after</h2>
       <p>Several paintings on this site come with the original plate. On the Dead City and Orphan Black pages you can wipe between plate and final, and The Creator page has a layer-by-layer breakdown of the painting.</p>
       <h2>Hiring a matte painter in Toronto</h2>
-      <p>Pat works from Toronto, Ontario, Canada, with productions in Toronto, Montreal and Vancouver, and can be reached directly by e-mail or phone for studio or freelance matte painting work. A PDF résumé with the full credit list is below.</p>''',
+      <p>Pat works from Toronto, Ontario, Canada, with productions in Toronto, Montreal and Vancouver, and can be reached directly by e-mail for studio or freelance matte painting work. A PDF résumé with the full credit list is below.</p>''',
       figs=[('/matte/tl.jpg', 'The Creator · MARZ VFX', W('the-creator')), ('/matte/dc.jpg', 'The Walking Dead: Dead City · MARZ VFX', W('the-walking-dead-dead-city')),
             ('/matte/druid_matte_11.jpg', 'Garm Wars: The Last Druid · Intelligent Creatures', W('garm-wars-the-last-druid')),
             ('/matte/re1.jpg', 'Resident Evil: Retribution 3D · Mr. X', W('resident-evil-retribution')),
@@ -440,7 +439,7 @@ SPECIALTIES = [
       <h2>Concept art that goes all the way to the shot</h2>
       <p>Pat is also a matte painter, compositor and VFX supervisor, so the same artist can take an idea from concept painting through to a finished environment. See his <a href="/matte-painter-toronto/">matte painting</a> and <a href="/vfx-supervisor-toronto/">visual effects</a> pages.</p>
       <h2>Hiring a concept artist in Toronto</h2>
-      <p>Pat works from Toronto, Ontario, Canada, with productions in Toronto, Montreal and Vancouver. Get in touch by e-mail or phone; the full credit list is in the PDF résumé.</p>''',
+      <p>Pat works from Toronto, Ontario, Canada, with productions in Toronto, Montreal and Vancouver. Get in touch by e-mail; the full credit list is in the PDF résumé.</p>''',
       figs=[('/concept/shut-in.jpg', 'Shut In · Diamond Box Entertainment', None), ('/concept/ae01.jpg', 'Æon Flux — City Design · MARZ', W('aeon-flux')),
             ('/concept/collosal03.jpg', 'Colossal — 2016 · dir. Nacho Vigalondo', W('colossal')),
             ('/concept/druid_concept_01.jpg', 'Garm Wars: The Last Druid · Intelligent Creatures', W('garm-wars-the-last-druid')),
@@ -471,7 +470,7 @@ SPECIALTIES = [
       <h2>From storyboard to final composite</h2>
       <p>Because Pat also works as a <a href="/storyboard-artist-toronto/">storyboard artist</a>, <a href="/concept-artist-toronto/">concept artist</a> and <a href="/matte-painter-toronto/">matte painter</a>, he can plan a sequence on paper, design and paint its environments, and supervise and composite the shots.</p>
       <h2>Hiring a VFX supervisor in Toronto</h2>
-      <p>Pat works from Toronto, Ontario, Canada, with productions in Toronto, Montreal and Vancouver. Reach him directly by e-mail or phone; the PDF résumé has the full credit list.</p>''',
+      <p>Pat works from Toronto, Ontario, Canada, with productions in Toronto, Montreal and Vancouver. Reach him directly by e-mail; the PDF résumé has the full credit list.</p>''',
       figs=[('/vfx/devilsden.jpg', 'The Devil’s Den · Spy Films', W('skrillex-the-devils-den')),
             ('/aobm/erupt.jpg', 'ERUPT — Art of Beat-Making · Secret Level Films', W('erupt-art-of-beat-making')),
             ('/vfx/meteor1.jpg', 'Meteor Project · VFX breakdown', None), ('/vfx/meteor2.jpg', 'Meteor Project · VFX breakdown', None),
@@ -495,7 +494,7 @@ SPECIALTIES = [
       <h2>Boards from someone who also does the VFX</h2>
       <p>Storyboarding has been part of Pat’s work throughout his career: his résumé lists storyboard artist alongside VFX supervisor and senior VFX compositor at Parktown Productions and at Fuel Industries / Fuel Films / Karbon Arc. He is also a <a href="/vfx-supervisor-toronto/">VFX supervisor</a>, <a href="/matte-painter-toronto/">matte painter</a> and <a href="/concept-artist-toronto/">concept artist</a>, so his boards are drawn by someone who knows how the shots will be built.</p>
       <h2>Hiring a storyboard artist in Toronto</h2>
-      <p>Pat works from Toronto, Ontario, Canada. Get in touch by e-mail or phone; the PDF résumé has the full credit list.</p>''',
+      <p>Pat works from Toronto, Ontario, Canada. Get in touch by e-mail; the PDF résumé has the full credit list.</p>''',
       figs=[('/storyboard/sony1.jpg', 'Sony 3D — Two Worlds · dir. Arev Manoukian', None), ('/storyboard/sony2.jpg', 'Sony 3D — Two Worlds', None),
             ('/storyboard/nokia.jpg', 'Nokia — The Passenger · Commercial', None), ('/storyboard/twins.jpg', 'Twins Effect 2 · Feature film', None),
             ('/storyboard/500.jpg', '“500” · Music video', None), ('/storyboard/msheireb.jpg', 'Msheireb Properties — Downtown Doha', None)],

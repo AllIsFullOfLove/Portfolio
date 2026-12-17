@@ -770,11 +770,9 @@
   audio.pause();                            // never auto-starts
   if(!document.hidden) start();
 })();
-/* ---- CONTACT: e-mail / phone are assembled at runtime so they never sit in the page source ---- */
+/* ---- CONTACT: e-mail is assembled at runtime so it never sits in the page source ---- */
 (function(){
   var EMAIL=['patlau','com'].join('.')+'@'+['gmail','com'].join('.');
-  var PHONE=['+1','647','921','8241'];
-  var PHONE_TEL=PHONE.join(''), PHONE_TXT=PHONE[0]+' '+PHONE[1]+' '+PHONE[2]+' '+PHONE[3];
   var GMAIL='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(EMAIL);
   var coarse=window.matchMedia&&window.matchMedia('(pointer:coarse)').matches;
   var pop=null, owner=null;
@@ -797,14 +795,11 @@
     if(owner===btn){ close(); return; }
     close();
     pop=document.createElement('div'); pop.className='cpop'; pop.setAttribute('role','menu');
-    var v=document.createElement('p'); v.className='cpop-val'; v.textContent= kind==='email'?EMAIL:PHONE_TXT; pop.appendChild(v);
+    var v=document.createElement('p'); v.className='cpop-val'; v.textContent=EMAIL; pop.appendChild(v);
     if(kind==='email'){
       pop.appendChild(item('Write in Gmail', GMAIL, null, true));
       pop.appendChild(item('Open mail app', 'mailto:'+EMAIL));
       pop.appendChild(item('Copy address', null, function(el){ copy(EMAIL, el); }));
-    } else {
-      pop.appendChild(item('Call', 'tel:'+PHONE_TEL));
-      pop.appendChild(item('Copy number', null, function(el){ copy(PHONE_TXT, el); }));
     }
     document.body.appendChild(pop);
     var r=btn.getBoundingClientRect(), pw=pop.offsetWidth;
@@ -816,10 +811,8 @@
   document.querySelectorAll('[data-contact]').forEach(function(b){
     var kind=b.getAttribute('data-contact');
     b.setAttribute('aria-haspopup','menu'); b.setAttribute('aria-expanded','false');
-    if(kind==='tel') b.setAttribute('href','tel:'+PHONE_TEL);
     if(kind==='email') b.setAttribute('href','mailto:'+EMAIL);
     b.addEventListener('click', function(e){
-      if(kind==='tel' && coarse) return;            // phones: tap-to-call straight away, as before
       e.preventDefault(); e.stopPropagation(); openPop(b, kind);
     });
   });
